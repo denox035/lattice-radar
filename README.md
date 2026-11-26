@@ -14,7 +14,7 @@ The board applies the watchlist's own structural test at every size — not only
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input /path/to/snapshot.json
 ```
 
-Node 22 or later, standard library only, no install. The program reads the snapshot, writes the ranked board to `out/board.json`, the dashboard data to `out/data.js`, and copies `dashboard/` and `screenshots/` to `out/`, then writes `out/dossier.json`. Two runs write byte-identical output.
+Node 22 or later, standard library only, no install. The program reads the snapshot, writes the ranked board to `out/board.json`, the dashboard data to `out/data.js`, and copies `dashboard/` and `screenshots/` to `out/`, then writes `out/dossier.json`. Two runs write byte-identical output. The farm plans are derived from each protocol's own record — category, chains, size and age — never from a hand-written list of names.
 
 ---
 

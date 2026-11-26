@@ -355,7 +355,7 @@ export function impliedValue(
   return { implied, growthPct, growthMult, maturityMult, age, peer, peers, band, pool };
 }
 
-/** Which factor carries this row's implied value most: its peer multiple, its growth, or its maturity. Size is the base, not a driver — every large row would name it. */
+/** Which factor carries this row's implied value most: its peer multiple, its growth, or its maturity. Size is the base, not a driver — every large row would name it. The comparison is in log space, so a multiple twice the market counts as much as a growth factor twice its base. */
 function driverFor(
   protocol: SnapshotProtocol,
   v: { peer: number; growthMult: number; maturityMult: number; age: number | null },
