@@ -1,8 +1,9 @@
 kit.tar.gz
 token-radar-01-kit/
+out/
 out1/
 out2/
-out/
 shot.mjs
+gatecheck.mjs
 node_modules/
 .DS_Store
